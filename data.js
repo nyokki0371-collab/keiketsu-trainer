@@ -2784,6 +2784,151 @@ const MERIDIANS = [
         locationRaw: "側腹部、(第11肋骨端下方)、(臍中央)と同じ高さ。",
         kaname5: "",
         guyu: ""
+      },
+      {
+        code: "GB27",
+        name: "五枢",
+        yomi: "ごすう",
+        locationRaw: "下腹部、臍中央の下方(3)寸、(上前腸骨棘)の[内]方。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB28",
+        name: "維道",
+        yomi: "いどう",
+        locationRaw: "下腹部、(上前腸骨棘)の[内下]方(5)分。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB29",
+        name: "居髎",
+        yomi: "きょりょう",
+        locationRaw: "殿部、(上前腸骨棘)と(大転子頂点)の[中点]。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB30",
+        name: "環跳",
+        yomi: "かんちょう",
+        locationRaw: "殿部、(大転子の頂点)と(仙骨裂孔)を結ぶ線上、(大転子頂点)から(3分の1)。",
+        altLocationRaw: "大腿部、(大転子の頂点)と(上前腸骨棘)の間、(大転子頂点)から(3分の1)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB31",
+        name: "風市",
+        yomi: "ふうし",
+        locationRaw: "大腿部外側、[直立]して[腕]を[下垂]し、[手掌]を[大腿部]に付けたとき、(中指)の(先端)があたる(腸脛靭帯)の[後]方陥凹部。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB32",
+        name: "中瀆",
+        yomi: "ちゅうとく",
+        locationRaw: "大腿部外側、(腸脛靭帯)の[後])方で、(膝窩横紋)の上方(7寸)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB33",
+        name: "膝陽関",
+        yomi: "ひざようかん",
+        locationRaw: "膝外側、(大腿二頭筋腱)と(腸脛靭帯)の間の陥凹部、(大腿骨外側上顆)の[後上]縁。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB34",
+        name: "陽陵泉",
+        yomi: "ようりょうせん",
+        locationRaw: "下腿外側、(腓骨頭)[前下方]の陥凹部。",
+        kaname5: "",
+        guyu: "合穴"
+      },
+      {
+        code: "GB35",
+        name: "陽交",
+        yomi: "ようこう",
+        locationRaw: "下腿外側、(腓骨)の[後]方、外果尖の上方(7寸)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB36",
+        name: "外丘",
+        yomi: "がいきゅう",
+        locationRaw: "下腿外側、(腓骨)の[前]方、外果尖の上方(7寸)。",
+        kaname5: "郄穴",
+        guyu: ""
+      },
+      {
+        code: "GB37",
+        name: "光明",
+        yomi: "こうめい",
+        locationRaw: "下腿外側、(腓骨)の[前]方、外果尖の上方(5寸)。",
+        kaname5: "絡穴",
+        guyu: ""
+      },
+      {
+        code: "GB38",
+        name: "陽輔",
+        yomi: "ようほ",
+        locationRaw: "下腿外側、(腓骨)の[前]方、外果尖の上方(4寸)。",
+        kaname5: "",
+        guyu: "経穴"
+      },
+      {
+        code: "GB39",
+        name: "懸鍾",
+        yomi: "けんしょう",
+        locationRaw: "下腿外側、(腓骨)の[前]方、外果尖の上方(3寸)。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB40",
+        name: "丘墟",
+        yomi: "きゅうきょ",
+        locationRaw: "足関節前外側、(長指伸筋腱)[外]側の陥凹部、(外果尖)の[前下]方。",
+        kaname5: "原穴",
+        guyu: ""
+      },
+      {
+        code: "GB41",
+        name: "足臨泣",
+        yomi: "あしりんきゅう",
+        locationRaw: "足背、第(4)・第(5中足骨底接合部)の[遠]位、第(5)指の(長指伸筋腱)[外]側の陥凹部。",
+        kaname5: "兪穴",
+        guyu: "兪穴"
+      },
+      {
+        code: "GB42",
+        name: "地五会",
+        yomi: "ちごえ",
+        locationRaw: "足背、第(4)・第(5中足骨)間、第(4)中足指節関節の[近]位陥凹部。",
+        kaname5: "",
+        guyu: ""
+      },
+      {
+        code: "GB43",
+        name: "侠渓",
+        yomi: "きょうけい",
+        locationRaw: "足背、第(4)・第(5指)間、(みずかき)の[近]位、赤白肉際。",
+        kaname5: "",
+        guyu: "滎穴"
+      },
+      {
+        code: "GB44",
+        name: "足竅陰",
+        yomi: "あしきょういん",
+        locationRaw: "足の第(4)指、末節骨[外]側、爪甲角の[近]位[外]方(1分){指寸}、爪甲外側縁の垂線と爪甲基底部の水平線との交点。",
+        kaname5: "",
+        guyu: "井穴"
       }
     ]
   }
